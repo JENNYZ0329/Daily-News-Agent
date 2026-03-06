@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+
+# Local runtime artifacts
+storage /latest_bulletin.txt
+storage /latest_meta.json
+storage /latest_urls.json
+storage /launchd.out.log
+storage /launchd.err.log
+storage /news_agent.db

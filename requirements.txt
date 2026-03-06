@@ -1,0 +1,11 @@
+feedparser==6.0.12
+PyYAML==6.0.3
+python-dateutil==2.9.0.post0
+python-dotenv==1.2.1
+openai==2.16.0
+twilio==9.10.0
+flask==3.0.3
+gunicorn==22.0.0
+rapidfuzz==3.12.2
+pytest==8.3.4
+google-cloud-firestore==2.21.0

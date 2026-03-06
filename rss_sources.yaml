@@ -1,0 +1,60 @@
+- url: https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml
+  source: RBA Exchange Rates
+
+- url: https://www.rba.gov.au/rss/rss-cb-media-releases.xml
+  source: RBA Media releases
+
+- url: https://www.rba.gov.au/rss/rss-cb-speeches.xml
+  source: RBA Speeches
+
+- url: https://www.rba.gov.au/rss/rss-cb-bulletin.xml
+  source: RBA Bulletin
+
+- url: https://www.rba.gov.au/rss/rss-cb-fsr.xml
+  source: RBA Financial Stability Review
+
+- url: https://www.ft.com/rss/home/uk
+  source: Financial Times World
+
+- url: https://feeds.reuters.com/reuters/businessNews
+  source: Reuters Business
+
+- url: https://feeds.bloomberg.com/markets/news.rss
+  source: Bloomberg Markets
+
+- url: https://feeds.bbci.co.uk/news/world/rss.xml
+  source: BBC News World
+
+- url: https://feeds.bbci.co.uk/news/business/rss.xml
+  source: BBC News Business
+
+- url: https://feeds.bbci.co.uk/news/technology/rss.xml
+  source: BBC News Technology
+
+# Data-center and digital-infrastructure priority feeds
+- url: https://feeds.reuters.com/reuters/technologyNews
+  source: Reuters Technology
+
+- url: https://feeds.reuters.com/reuters/worldNews
+  source: Reuters World
+
+- url: https://www.theregister.com/on_prem/systems/headlines.atom
+  source: The Register On-Prem Systems
+
+- url: https://www.theregister.com/on_prem/storage/headlines.atom
+  source: The Register On-Prem Storage
+
+- url: https://www.theregister.com/software/ai_ml/headlines.atom
+  source: The Register Software AI+ML
+
+- url: https://feeds.feedburner.com/ServeTheHome
+  source: ServeTheHome
+
+- url: https://blogs.cisco.com/datacenter/feed
+  source: Cisco Data Center Blog
+
+- url: https://datacenternews.asia/feed
+  source: DataCenterNews Asia
+
+- url: https://datacenterpost.com/feed
+  source: Data Center Post
